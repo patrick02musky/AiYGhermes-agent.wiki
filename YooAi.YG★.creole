@@ -1,0 +1,3 @@
+Welcome to the AiYGhermes-agent wiki!
+
+Generation of internal documentation, training materials, and strategic drafts is authorised; external or client-facing materials follow established approval workflows. business clients openchatai ### ### [text](url)
